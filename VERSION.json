@@ -1,0 +1,39 @@
+{
+  "name": "mushref-system",
+  "version": "2.1.0",
+  "description": "Mushref - Smart Attendance System with NFC (نظام الحضور الذكي)",
+  "release_date": "2026-04-08",
+  "authors": ["Mushref Team"],
+  "environment": "development",
+  "changelog": [
+    {
+      "version": "2.1.0",
+      "date": "2026-04-08",
+      "changes": [
+        "Added development safety system (CONTRIBUTING.md, DEVELOPMENT.md)",
+        "Added comprehensive .gitignore",
+        "Added critical code comments throughout backend and frontend",
+        "Added VERSION.json for version tracking",
+        "Added .env.example for environment variable documentation"
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-04-06",
+      "changes": [
+        "Restructured project into backend/ and frontend/ directories",
+        "Added Flask blueprints (auth, dashboard, export, nfc)",
+        "Added AI engine for deprivation risk prediction",
+        "Added student photo upload system",
+        "Added doctor-specific subject filtering"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-03-01",
+      "changes": [
+        "Initial release with login, attendance tracking, NFC integration"
+      ]
+    }
+  ]
+}

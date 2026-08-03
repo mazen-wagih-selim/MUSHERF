@@ -1,0 +1,61 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyz
+
+# ==========================================
+# Virtual Environment
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Environment Variables (NEVER commit)
+# ==========================================
+.env
+.env.local
+.env.production
+
+# ==========================================
+# IDE / Editor
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Build Artifacts
+# ==========================================
+build/
+dist/
+*.spec
+*.egg-info/
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# Uploaded Files (keep directory, ignore content)
+# ==========================================
+frontend/static/uploads/*
+!frontend/static/uploads/.gitkeep
+!frontend/static/uploads/logo.png
+!frontend/static/uploads/default_avatar.png

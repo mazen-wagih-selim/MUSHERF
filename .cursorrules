@@ -1,0 +1,25 @@
+# Mushref Project - Smart NFC Attendance System
+
+## Project Overview
+- **Name:** Mushref (مشرف)
+- **Goal:** NFC-based attendance tracking for students and doctors at Zagazig National University.
+- **Tech Stack:** Python (Backend), MySQL (Database), React/Tailwind (Frontend).
+
+## Core Rules & Terminology
+- **The "Doctor" Rule:** NEVER use the word "Lecturer". Always use "Doctor" in UI, variables, and documentation (e.g., `doctor_id`, `doctor_name`).
+- **Bilingual Support:** Always provide prompts and comments in both Arabic and English as requested by the user.
+- **File Scoping:** Always scan the `@Codebase` before suggesting changes to ensure consistency with existing logic.
+
+## Directory Structure
+- `backend/`: Contains Flask/Python logic and routes (`app.py`, `routes/`).
+- `frontend/templates/`: HTML files (e.g., `index.html`).
+- `frontend/static/`: JavaScript (`app.js`) and CSS/Assets.
+- `backend/database/`: SQL schemas and database configuration.
+
+## Coding Standards
+- **CSS:** Use Tailwind CSS utility classes exclusively for styling.
+- **Backend:** Keep routes modular in `backend/routes/`.
+- **Response Format:** APIs must return JSON in the format `{"success": true, "data": ...}` or `{"success": false, "error": "message"}`.
+
+## Hardware Logic (NFC)
+- The system interacts with an Arduino/NFC reader. Ensure that attendance logic handles real-time scans and updates the `attendance` table immediately.
